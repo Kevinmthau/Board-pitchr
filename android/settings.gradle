@@ -1,0 +1,2 @@
+rootProject.name = 'pitchr'
+include ':app'
