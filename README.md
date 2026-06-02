@@ -1,6 +1,21 @@
 # Pitchr
 
-Generated Board Web SDK game scaffold.
+Board Web SDK game based on the Pitchr vignette spec. Two players act as
+movie executives, stamp green or red inkpads, review movie pitches against
+changing Hot and Not trends, and compare final box office totals.
+
+## Gameplay
+
+- Stamp a player's Start pad to ready that side, or use Start Now in browser
+  preview.
+- During the round, stamp Green then the pitch card to approve it, or stamp
+  Red then the pitch card to pass.
+- Approved pitches are evaluated against the active Hots and Nots, with
+  delayed phone notifications showing money and rating.
+- Trend changes are queued by time and only apply when that player's next
+  pitch appears.
+- After 60 seconds, the results screen shows total profit, average rating,
+  biggest hit, and biggest flop for each player.
 
 ## Layout
 
@@ -46,19 +61,10 @@ page.
 
 ## Version Control
 
-This generated game is intended to be its own Git repository. The scaffold
-initializes a local repo by default. Create the remote manually when you are
-ready to publish:
+This game is published as a public standalone repository:
 
-```bash
-gh repo create pitchr --private --source . --remote origin --push
-```
-
-Without GitHub CLI:
-
-```bash
-git remote add origin git@github.com:<owner>/pitchr.git
-git push -u origin main
+```text
+https://github.com/Kevinmthau/Board-pitchr
 ```
 
 ## Board Web SDK Updates

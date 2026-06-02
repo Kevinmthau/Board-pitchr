@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "Minimal web game scaffold demonstrating the Board Web SDK.",
+  "description": "Two-player Board stamping game about approving and rejecting movie pitches.",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
